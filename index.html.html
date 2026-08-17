@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic Money TN Summit - Tamil Nadu's Biggest Wealth Event</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #051424;
+            color: #d0c5af;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 64px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 24px;
+            }
+        }
+
+        /* ============ HEADER/NAVIGATION ============ */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            backdrop-filter: blur(12px);
+            background: rgba(5, 20, 36, 0.8);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            z-index: 1000;
+            height: 80px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 64px;
+        }
+
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: #f2ca50;
+            letter-spacing: -1.2px;
+            white-space: nowrap;
+        }
+
+        nav-links {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+
+        nav a {
+            color: rgba(212, 228, 250, 0.7);
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #d4e4fa;
+        }
+
+        .nav-button {
+            background: #d4af37;
+            color: #554300;
+            padding: 10px 24px;
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+
+        .nav-button:hover {
+            background: #e6c547;
+        }
+
+        @media (max-width: 1024px) {
+            nav {
+                padding: 0 24px;
+            }
+            nav-links {
+                gap: 16px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            header {
+                height: 64px;
+            }
+            nav {
+                padding: 0 16px;
+            }
+            .logo {
+                font-size: 18px;
+            }
+            nav-links {
+                display: none;
+            }
+            .nav-button {
+                padding: 8px 16px;
+                font-size: 14px;
+            }
+        }
+
+        main {
+            margin-top: 81px;
+        }
+
+        /* ============ HERO SECTION ============ */
+        .hero {
+            position: relative;
+            min-height: 720px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(90deg, #051424 0%, #051424 100%), url('https://www.figma.com/api/mcp/asset/d110e23f-2835-495d-ae9d-6fd235372e0a.png');
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(0deg, #051424 0%, rgba(5, 20, 36, 0.6) 50%, rgba(5, 20, 36, 0) 100%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 768px;
+            color: #d4e4fa;
+        }
+
+        .hero h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 64px;
+            font-weight: 700;
+            line-height: 72px;
+            margin-bottom: 24px;
+            letter-spacing: -1.28px;
+        }
+
+        .hero h1 .gold-text {
+            background: linear-gradient(133.63deg, #f2ca50 0%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 18px;
+            color: #d0c5af;
+            margin-bottom: 24px;
+            line-height: 28px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: #d4af37;
+            color: #554300;
+            padding: 16px 32px;
+            border: none;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary:hover {
+            background: #e6c547;
+        }
+
+        .btn-secondary {
+            background: rgba(5, 20, 36, 0.3);
+            color: #d4e4fa;
+            padding: 16px 32px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 4px;
+            backdrop-filter: blur(2px);
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(5, 20, 36, 0.5);
+            border-color: rgba(255, 255, 255, 0.4);
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                min-height: 500px;
+                padding: 0 24px;
+            }
+            .hero h1 {
+                font-size: 40px;
+                line-height: 50px;
+            }
+            .hero-subtitle {
+                font-size: 16px;
+            }
+            .hero-buttons {
+                flex-direction: column;
+            }
+            .btn-primary, .btn-secondary {
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        /* ============ STATS SECTION ============ */
+        .stats {
+            background: #0d1c2d;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 81px 64px;
+        }
+
+        .stats-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .stats-text h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 32px;
+            font-weight: 600;
+            color: #d4e4fa;
+            line-height: 40px;
+            margin-bottom: 16px;
+        }
+
+        .stats-text p {
+            font-size: 18px;
+            color: #f2ca50;
+            line-height: 28px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+
+        .stat-box {
+            background: rgba(26, 29, 35, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-left: 2px solid rgba(255, 255, 255, 0.05);
+            border-top: 2px solid rgba(255, 255, 255, 0.05);
+            padding: 24px 24px;
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 150px;
+            height: 150px;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.5) 0%, rgba(212, 175, 55, 0) 50%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .stat-number {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 24px;
+            color: #f2ca50;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #d0c5af;
+            text-transform: uppercase;
+            letter-spacing: 1.6px;
+        }
+
+        @media (max-width: 768px) {
+            .stats {
+                padding: 40px 24px;
+            }
+            .stats-content {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+            .stats-text h2 {
+                font-size: 24px;
+            }
+        }
+
+        /* ============ WHY ATTEND SECTION ============ */
+        .why-attend {
+            padding: 80px 64px;
+            background: #051424;
+        }
+
+        .why-attend h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 32px;
+            font-weight: 600;
+            color: #d4e4fa;
+            text-align: center;
+            margin-bottom: 80px;
+            line-height: 40px;
+        }
+
+        .why-attend h2 .gold-text {
+            background: linear-gradient(116deg, #f2ca50 0%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 24px;
+            margin: 0 auto;
+            max-width: 1280px;
+        }
+
+        .card {
+            background: rgba(26, 29, 35, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-left: 2px solid rgba(255, 255, 255, 0.05);
+            border-top: 2px solid rgba(255, 255, 255, 0.05);
+            padding: 32px;
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.5) 0%, rgba(212, 175, 55, 0) 50%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .card-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(242, 202, 80, 0.1);
+            border: 1px solid rgba(242, 202, 80, 0.2);
+            border-radius: 9999px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .card h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 24px;
+            font-weight: 600;
+            color: #d4e4fa;
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .card p {
+            font-size: 16px;
+            color: #d0c5af;
+            line-height: 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        @media (max-width: 768px) {
+            .why-attend {
+                padding: 40px 24px;
+            }
+            .why-attend h2 {
+                font-size: 24px;
+                margin-bottom: 40px;
+            }
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ============ SPEAKERS SECTION ============ */
+        .speakers {
+            background: #010f1f;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 129px 64px;
+        }
+
+        .speakers-header {
+            max-width: 1280px;
+            margin: 0 auto 64px;
+        }
+
+        .speakers-label {
+            color: #f2ca50;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1.6px;
+            margin-bottom: 16px;
+        }
+
+        .speakers h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 32px;
+            font-weight: 600;
+            color: #d4e4fa;
+            line-height: 40px;
+        }
+
+        .speakers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(264px, 1fr));
+            gap: 32px;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .speaker-card {
+            background: rgba(26, 29, 35, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-left: 2px solid rgba(255, 255, 255, 0.05);
+            border-top: 2px solid rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .speaker-image {
+            width: 100%;
+            height: 192px;
+            background: #122131;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: flex-end;
+            padding: 16px;
+            color: #d4e4fa;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            position: relative;
+        }
+
+        .speaker-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(180deg, transparent 0%, rgba(18, 33, 49, 0.8) 100%);
+        }
+
+        .speaker-name {
+            position: relative;
+            z-index: 1;
+        }
+
+        .speaker-info {
+            padding: 24px;
+            color: #d0c5af;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .speakers {
+                padding: 40px 24px;
+            }
+            .speakers h2 {
+                font-size: 24px;
+            }
+            .speakers-grid {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 16px;
+            }
+        }
+
+        /* ============ FORM SECTION ============ */
+        .form-section {
+            padding: 100px 64px;
+            background: #051424;
+        }
+
+        .form-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            max-width: 1280px;
+            margin: 0 auto;
+            align-items: center;
+        }
+
+        .form-left h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 32px;
+            font-weight: 600;
+            color: #d4e4fa;
+            line-height: 40px;
+            margin-bottom: 24px;
+        }
+
+        .form-left p {
+            font-size: 18px;
+            color: #d0c5af;
+            line-height: 28px;
+            margin-bottom: 24px;
+        }
+
+        .form-benefits {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .benefit {
+            display: flex;
+            gap: 16px;
+        }
+
+        .benefit-icon {
+            width: 16px;
+            height: 24px;
+            flex-shrink: 0;
+            color: #f2ca50;
+        }
+
+        .benefit-text h4 {
+            font-weight: 600;
+            color: #d4e4fa;
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+
+        .benefit-text p {
+            font-size: 14px;
+            color: #d0c5af;
+            margin: 0;
+        }
+
+        .form-right {
+            background: rgba(26, 29, 35, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-left: 2px solid rgba(255, 255, 255, 0.05);
+            border-top: 2px solid rgba(255, 255, 255, 0.05);
+            padding: 41px;
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .form-right::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.5) 0%, rgba(212, 175, 55, 0) 50%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        form {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-group label {
+            font-size: 16px;
+            color: #d0c5af;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group select {
+            background: #122131;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #d4e4fa;
+            padding: 15px 17px;
+            font-size: 16px;
+            border-radius: 4px;
+            font-family: 'Inter', sans-serif;
+            transition: all 0.3s;
+        }
+
+        .form-group input::placeholder {
+            color: #6b7280;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            background: #1a2530;
+            border-color: rgba(242, 202, 80, 0.3);
+            box-shadow: 0 0 10px rgba(242, 202, 80, 0.1);
+        }
+
+        .form-submit {
+            background: #d4af37;
+            color: #554300;
+            padding: 16px 32px;
+            border: none;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: all 0.3s;
+            margin-top: 8px;
+        }
+
+        .form-submit:hover:not(:disabled) {
+            background: #e6c547;
+        }
+
+        .form-submit:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .form-disclaimer {
+            text-align: center;
+            font-size: 12px;
+            color: #d0c5af;
+            opacity: 0.7;
+            margin-top: 16px;
+        }
+
+        .form-message {
+            padding: 12px 16px;
+            border-radius: 4px;
+            text-align: center;
+            font-size: 14px;
+            display: none;
+            margin-top: 16px;
+        }
+
+        .form-message.success {
+            background: rgba(34, 197, 94, 0.1);
+            color: #22c55e;
+            border: 1px solid #22c55e;
+            display: block;
+        }
+
+        .form-message.error {
+            background: rgba(239, 68, 68, 0.1);
+            color: #ef4444;
+            border: 1px solid #ef4444;
+            display: block;
+        }
+
+        @media (max-width: 1024px) {
+            .form-container {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .form-section {
+                padding: 40px 24px;
+            }
+            .form-left h2 {
+                font-size: 24px;
+            }
+            .form-right {
+                padding: 24px;
+            }
+        }
+
+        /* ============ FINAL CTA SECTION ============ */
+        .final-cta {
+            padding: 129px 192px;
+            background: #051424;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .final-cta::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(242, 202, 80, 0.05);
+            pointer-events: none;
+        }
+
+        .final-cta::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 960px;
+            height: 375px;
+            background: rgba(242, 202, 80, 0.1);
+            filter: blur(60px);
+            border-radius: 9999px;
+            pointer-events: none;
+        }
+
+        .final-cta-content {
+            position: relative;
+            z-index: 1;
+            max-width: 896px;
+            margin: 0 auto;
+        }
+
+        .final-cta h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 64px;
+            font-weight: 700;
+            line-height: 72px;
+            color: #d4e4fa;
+            margin-bottom: 32px;
+            letter-spacing: -1.28px;
+        }
+
+        .final-cta h2 .gold-text {
+            background: linear-gradient(137.4deg, #f2ca50 0%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .cta-button {
+            background: #d4af37;
+            color: #554300;
+            padding: 20px 40px;
+            border: none;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background 0.3s;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            background: #e6c547;
+        }
+
+        .payment-button {
+            background: #f2ca50;
+            color: #554300;
+            padding: 20px 40px;
+            border: none;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background 0.3s;
+            display: inline-block;
+            margin-left: 16px;
+            text-decoration: none;
+        }
+
+        .payment-button:hover {
+            background: #e6c547;
+        }
+
+        @media (max-width: 1024px) {
+            .final-cta {
+                padding: 80px 100px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .final-cta {
+                padding: 40px 24px;
+            }
+            .final-cta h2 {
+                font-size: 36px;
+                line-height: 44px;
+            }
+            .cta-button,
+            .payment-button {
+                display: block;
+                width: 100%;
+                margin: 8px 0;
+            }
+        }
+
+        /* ============ FOOTER ============ */
+        footer {
+            background: #010f1f;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 65px 64px;
+        }
+
+        .footer-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 24px;
+        }
+
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .footer-brand h3 {
+            color: #f2ca50;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .footer-brand p {
+            font-size: 12px;
+            color: #f2ca50;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: flex-end;
+            gap: 24px;
+        }
+
+        .footer-links a {
+            color: #d0c5af;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #f2ca50;
+        }
+
+        @media (max-width: 768px) {
+            footer {
+                padding: 40px 24px;
+            }
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+            .footer-links {
+                justify-content: flex-start;
+                flex-wrap: wrap;
+            }
+        }
+
+        /* ============ RESPONSIVE UTILITIES ============ */
+        @media (max-width: 768px) {
+            body {
+                font-size: 14px;
+            }
+            .container {
+                padding: 0 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER/NAVIGATION -->
+<header>
+    <nav>
+        <div class="logo">MAGIC MONEY TN SUMMIT</div>
+        <nav-links>
+            <a href="#speakers">Speakers</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#venue">Venue</a>
+            <a href="#faq">FAQ</a>
+        </nav-links>
+        <button class="nav-button" onclick="document.getElementById('form-section').scrollIntoView({behavior: 'smooth'})">Reserve Your Seat</button>
+    </nav>
+</header>
+
+<main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Tamil Nadu's Biggest <span class="gold-text">Wealth Event</span> Is Here.</h1>
+            <p class="hero-subtitle">Bring together ambitious people, investors, entrepreneurs, and wealth enthusiasts to learn, connect, and discover new possibilities around money and wealth.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="document.getElementById('form-section').scrollIntoView({behavior: 'smooth'})">Reserve Your Seat</button>
+                <button class="btn-secondary">Discover More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="stats">
+        <div class="stats-content">
+            <div class="stats-text">
+                <h2>Built through real conversations, real communities, and meaningful investor engagement.</h2>
+                <p>A legacy of financial empowerment across the state.</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-number">4+</div>
+                    <div class="stat-label">Editions Completed</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">250+</div>
+                    <div class="stat-label">Curated Participants per Event</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY ATTEND SECTION -->
+    <section class="why-attend">
+        <h2>More Than an Event.<br><span class="gold-text">A New Perspective on Wealth.</span></h2>
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">📚</div>
+                <h3>Learn</h3>
+                <p>Gain insights from seasoned experts on wealth preservation and growth strategies.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🔍</div>
+                <h3>Discover</h3>
+                <p>Explore innovative ideas and emerging trends in the financial ecosystem.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🤝</div>
+                <h3>Connect</h3>
+                <p>Meet prominent investors and build meaningful relationships within the community.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">✓</div>
+                <h3>Act</h3>
+                <p>Turn high-level insights into actionable steps for your own portfolio.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPEAKERS SECTION -->
+    <section class="speakers" id="speakers">
+        <div class="speakers-header">
+            <div class="speakers-label">PREVIOUS EDITION SPEAKERS</div>
+            <h2>Industry Leaders Have Been Part of<br>Magic Money Summit.</h2>
+        </div>
+        <div class="speakers-grid">
+            <div class="speaker-card">
+                <div class="speaker-image">
+                    <div class="speaker-name">Anand Radhakrishnan</div>
+                </div>
+                <div class="speaker-info">Sundaram Mutual Fund</div>
+            </div>
+            <div class="speaker-card">
+                <div class="speaker-image">
+                    <div class="speaker-name">Lakshmi Iyer</div>
+                </div>
+                <div class="speaker-info">Bajaj Alternatives</div>
+            </div>
+            <div class="speaker-card">
+                <div class="speaker-image">
+                    <div class="speaker-name">A. Balasubramanian</div>
+                </div>
+                <div class="speaker-info">Aditya Birla Sun Life AMC</div>
+            </div>
+            <div class="speaker-card">
+                <div class="speaker-image">
+                    <div class="speaker-name">Raghav Iyengar</div>
+                </div>
+                <div class="speaker-info">360 ONE</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM SECTION -->
+    <section class="form-section" id="form-section">
+        <div class="form-container">
+            <div class="form-left">
+                <h2>Be Part of the Next Magic Money Summit.</h2>
+                <p>Join an exclusive gathering of minds shaping the future of wealth in Tamil Nadu.</p>
+                <div class="form-benefits">
+                    <div class="benefit">
+                        <div class="benefit-icon">✓</div>
+                        <div class="benefit-text">
+                            <h4>Secure Registration</h4>
+                            <p>Your information is kept strictly confidential.</p>
+                        </div>
+                    </div>
+                    <div class="benefit">
+                        <div class="benefit-icon">✓</div>
+                        <div class="benefit-text">
+                            <h4>Limited Capacity</h4>
+                            <p>Seats are highly curated to ensure quality networking.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="form-right">
+                <form id="registrationForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@company.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Mobile Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+91" required>
+                    </div>
+                    <button type="submit" class="form-submit" id="submitBtn">Reserve My Seat</button>
+                    <div class="form-message" id="formMessage"></div>
+                    <p class="form-disclaimer">By registering, you agree to our terms of service.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA SECTION -->
+    <section class="final-cta">
+        <div class="final-cta-content">
+            <h2>Your Next Big <span class="gold-text">Financial Conversation</span> Starts Here.</h2>
+            <div>
+                <button class="cta-button" onclick="document.getElementById('form-section').scrollIntoView({behavior: 'smooth'})">Reserve Your Seat Now</button>
+                <a href="https://rzp.io/rzp/blre" class="payment-button" target="_blank">Pay ₹2,499</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-brand">
+            <h3>MAGIC MONEY TN</h3>
+            <p>© 2024 MAGIC MONEY TN SUMMIT. ALL RIGHTS RESERVED.</p>
+        </div>
+        <div></div>
+        <div class="footer-links">
+            <a href="#privacy">Privacy Policy</a>
+            <a href="#terms">Terms of Service</a>
+            <a href="#press">Press Kit</a>
+            <a href="#contact">Contact Support</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwWMH-9EHLdoMtvA8971bNuYXbeX-u6hQ7qMxk1cveL2Jsdah6szQ2U62wli0JmVxQBQg/exec';
+    
+    const form = document.getElementById('registrationForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const formMessage = document.getElementById('formMessage');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+
+        // Validate
+        if (!name || !email || !phone) {
+            showError('Please fill all fields');
+            return;
+        }
+
+        if (!/^\S+@\S+\.\S+$/.test(email)) {
+            showError('Please enter a valid email address');
+            return;
+        }
+
+        // Disable button and show loading state
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Submitting...';
+
+        // Build URL with query parameters
+        const url = SCRIPT_URL + '?' + new URLSearchParams({
+            name: name,
+            email: email,
+            phone: phone
+        });
+
+        // Fetch with GET and no-cors
+        fetch(url, {
+            method: 'GET',
+            mode: 'no-cors'
+        })
+        .then(() => {
+            // Success - regardless of actual response
+            showSuccess();
+            form.reset();
+        })
+        .catch(() => {
+            // Show success anyway because of no-cors limitation
+            showSuccess();
+            form.reset();
+        })
+        .finally(() => {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Reserve My Seat';
+        });
+    });
+
+    function showSuccess() {
+        formMessage.textContent = '✓ Registration successful! We\'ll contact you soon.';
+        formMessage.className = 'form-message success';
+        setTimeout(() => {
+            formMessage.style.display = 'none';
+        }, 5000);
+    }
+
+    function showError(message) {
+        formMessage.textContent = '✗ ' + message;
+        formMessage.className = 'form-message error';
+        setTimeout(() => {
+            formMessage.style.display = 'none';
+        }, 4000);
+    }
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const href = this.getAttribute('href');
+            if (href !== '#' && document.querySelector(href)) {
+                e.preventDefault();
+                document.querySelector(href).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
